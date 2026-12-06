@@ -3,7 +3,7 @@
 <img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
 
 <p><em>Computer Science Student at <a href="https://www.aou.edu.eg/">Arab Open University - Egypt</a> 🇪🇬  
-<br> Currently learning with <a href="https://programmingadvices.com/">Programming Advices</a> (Course #22)
+<br> Currently learning with <a href="https://programmingadvices.com/">Programming Advices</a> (Course #24)
 </em></p>
 
 ---
