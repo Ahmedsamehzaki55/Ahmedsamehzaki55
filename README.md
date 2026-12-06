@@ -1,71 +1,47 @@
-<h2><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hi there! I'm Ahmed Sameh Zaki 👋</h2>
+### Ahmed Sameh Zaki
 
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
+**Computer Science student · software developer** — Cairo, Egypt
 
-<p><em>Computer Science Student at <a href="https://www.aou.edu.eg/">Arab Open University - Egypt</a> 🇪🇬  
-<br> Currently learning with <a href="https://programmingadvices.com/">Programming Advices</a> (Course #24)
-</em></p>
+Final-year Computer Science student at [Arab Open University](https://www.aou.edu.eg/), graduating 2027. I build with C# and .NET, and I care most about the parts that are easy to get wrong: money, concurrency and data integrity.
 
----
-
-### 🌐 Connect with me
-<p align="left">
-  <a href="mailto:ahmedsamehzaki55@gmail.com"><img src="https://img.icons8.com/color/48/gmail.png" width="35"/></a>
-  <a href="http://linkedin.com/in/ahmed-sameh-00336b326"><img src="https://img.icons8.com/color/48/linkedin.png" width="35"/></a>
-  <a href="https://www.facebook.com/ahmedsamehzaki55"><img src="https://img.icons8.com/color/48/facebook.png" width="35"/></a>
-  <a href="https://github.com/Ahmedsamehzaki55"><img src="https://img.icons8.com/material-outlined/48/github.png" width="35"/></a>
-</p>
+[Email](mailto:ahmedsamehzaki55@gmail.com) · [LinkedIn](https://linkedin.com/in/ahmedsamehzaki)
 
 ---
 
-### 💻 About Me
+### Projects
 
-```js
-const ahmed = {
-  pronouns: "He/Him",
-  studies: "Computer Science @ Arab Open University (Year 3)",
-  learning: ["C++", "C#", "Databases", "OOP", "Design Patterns", "Git & GitHub"],
-  tools: ["VS Code", "SQL Server", "Visual Studio", "Git"],
-  projects: [
-    "🏦 Bank System (C++)",
-    "🍕 Pizza Management System (C# WinForms)",
-    "🗂️ Student Management System (C# Console App)",
-    "💻 To-Do List App (C++)",
-  ],
-  extraKnowledge: ["Java", "Python (Basics)"],
-  goals: [
-    "🎯 Become a Back-End Engineer soon",
-    "🚀 Aim to grow into a Full Stack Developer",
-  ],
-  funFact: "I enjoy learning new tech and improving my projects step by step!"
-};
+**ContainerPool** — graduation project, in development
 
+A .NET platform for shared-container import purchasing: product catalogue, container capacity and order management, import-cost decision support, and a wallet with a double-entry ledger. Role-based access, idempotent payment attempts, row-version concurrency and pessimistic wallet locking.
 
-🚀 Current Learning:
-C# Advanced Concepts
+`.NET 9` · `ASP.NET Core MVC` · `EF Core` · `SQL Server` · `ASP.NET Core Identity`
 
-SQL & Database Design
+Private while it is still being built.
 
-Design Patterns and Clean Code
+**[DVLD](https://github.com/Ahmedsamehzaki55/DVLD)** — driving licence management system
 
-Object Oriented Programming
+Desktop application covering the whole licence lifecycle: applications, the three-stage test cycle, issuing, renewal, replacement, detention and release.
 
-Backend Fundamentals (.NET & APIs)
+`C#` · `WinForms` · `SQL Server`
 
-Git and Version Control
+**[Student API](https://github.com/Ahmedsamehzaki55/Student-API)** — REST API for student records
 
+Three-layer ASP.NET Core Web API over SQL Server stored procedures, documented with Swagger.
 
-| Project                           | Description                                                                                                                                                                                    | Language |
-| --------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 🏦 **Bank System**                | Advanced banking system where each user has privileges. Admins can manage currencies, control user permissions, handle wrong password attempts (lock system), and manage accounts dynamically. | C++      |
-| 🍕 **Pizza Management System**    | WinForms app to manage pizza orders and invoices                                                                                                                                               | C#       |
-| 🗂️ **Student Management System** | Console app to handle student records                                                                                                                                                          | C#       |
-| 💻 **To-Do List App**             | Simple task manager                                                                                                                                                                            | C++      |
+`ASP.NET Core` · `C#` · `ADO.NET` · `SQL Server`
 
+---
 
+### Toolbox
 
-| Languages             | Frameworks     | Tools                                   |
-| --------------------- | -------------- | --------------------------------------- |
-| C++, C#, Java, Python | .NET, WinForms | VS Code, Visual Studio, Git, SQL Server |
+`C#` · `ASP.NET Core` · `EF Core` · `ADO.NET` · `SQL Server` · `LINQ` · `Git` · `Docker` · `Swagger` · `Visual Studio`
 
+### Currently learning
 
+CI/CD · Angular · system design
+
+---
+
+### Earlier practice
+
+A C++ console banking system (accounts, transfers, currency handling, permissions) and a set of small WinForms and console exercises from my first two years. Kept here for the record, not as portfolio work.
